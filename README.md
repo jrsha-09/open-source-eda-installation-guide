@@ -1,6 +1,6 @@
 # Open-Source EDA Tools Installation Guide (Ubuntu / WSL2)
 
-Step-by-step documentation for installing open-source Electronic Design Automation (EDA) tools for RTL design, simulation, synthesis, analog schematic/layout, physical design, and RTL-to-GDSII flows using the [EDA-Tools-Installer](https://github.com/mukulkumar011/EDA-Tools-Installer) repository (NIELIT / SoCTeamup lab manual).
+Step-by-step documentation for installing open-source Electronic Design Automation (EDA) tools for RTL design, simulation, synthesis, analog schematic/layout, physical design, and RTL-to-GDSII flows using the [EDA-Tools-Installer](https://github.com/mukulkumar011/EDA-Tools-Installer) repository.
 
 ---
 
