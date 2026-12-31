@@ -136,10 +136,6 @@ Then repeat Steps 2 and 3.
 | `verilator: command not found` | Verilator is not installed or not on `PATH` | Re-run the installer, then `which verilator` |
 | `./obj_dir/Vup_counter_tb: No such file` | The build step failed or was skipped | Re-run Step 2 and check its last lines |
 
-## Why `make -f Vup_counter_tb.mk` is not needed
-
-The manual this lab follows asks you to run `make -f Vup_counter_tb.mk Vup_counter_tb` inside `obj_dir`. With `--binary`, Verilator already runs that make step during Step 2, so the executable is ready. The extra make is harmless but does nothing new.
-
 ## Where the VCD file goes
 
 `$dumpfile("up_counter.vcd")` writes the file relative to the folder where you run the program. This guide runs it from `Verilator/`, so the VCD lands there. If you run `./Vup_counter_tb` from inside `obj_dir/`, the VCD lands in `obj_dir/` instead.
