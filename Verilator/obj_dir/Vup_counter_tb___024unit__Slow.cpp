@@ -1,0 +1,24 @@
+// Verilated -*- C++ -*-
+// DESCRIPTION: Verilator output: Design implementation internals
+// See Vup_counter_tb.h for the primary calling header
+
+#include "Vup_counter_tb__pch.h"
+#include "Vup_counter_tb__Syms.h"
+#include "Vup_counter_tb___024unit.h"
+
+void Vup_counter_tb___024unit___ctor_var_reset(Vup_counter_tb___024unit* vlSelf);
+
+Vup_counter_tb___024unit::Vup_counter_tb___024unit(Vup_counter_tb__Syms* symsp, const char* v__name)
+    : VerilatedModule{v__name}
+    , vlSymsp{symsp}
+ {
+    // Reset structure values
+    Vup_counter_tb___024unit___ctor_var_reset(this);
+}
+
+void Vup_counter_tb___024unit::__Vconfigure(bool first) {
+    (void)first;  // Prevent unused variable warning
+}
+
+Vup_counter_tb___024unit::~Vup_counter_tb___024unit() {
+}
