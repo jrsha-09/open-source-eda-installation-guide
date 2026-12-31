@@ -1,0 +1,26 @@
+Time=                   0 | Reset =1 | Count = 0000 
+Time=                  10 | Reset =0 | Count = 0000 
+Time=                  15 | Reset =0 | Count = 0001 
+Time=                  25 | Reset =0 | Count = 0010 
+Time=                  35 | Reset =0 | Count = 0011 
+Time=                  45 | Reset =0 | Count = 0100 
+Time=                  55 | Reset =0 | Count = 0101 
+Time=                  65 | Reset =0 | Count = 0110 
+Time=                  75 | Reset =0 | Count = 0111 
+Time=                  85 | Reset =0 | Count = 1000 
+Time=                  95 | Reset =0 | Count = 1001 
+Time=                 105 | Reset =0 | Count = 1010 
+Time=                 115 | Reset =0 | Count = 1011 
+Time=                 125 | Reset =0 | Count = 1100 
+Time=                 135 | Reset =0 | Count = 1101 
+Time=                 145 | Reset =0 | Count = 1110 
+Time=                 155 | Reset =0 | Count = 1111 
+Time=                 165 | Reset =0 | Count = 0000 
+Time=                 175 | Reset =0 | Count = 0001 
+Time=                 185 | Reset =0 | Count = 0010 
+Time=                 195 | Reset =0 | Count = 0011 
+Time=                 205 | Reset =0 | Count = 0100 
+- up_counter_tb.v:17: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.038 2025-07-08
+- Verilator: $finish at 210ps; walltime 0.001 s; speed 164.088 ns/s
+- Verilator: cpu 0.001 s on 1 threads; alloced 89 MB
